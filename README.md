@@ -2,5 +2,7 @@
 
 laboratorio1
 
-este es mi primer ejercicio de github
+este es mi primer ejercicio de GitHub
+
+este es un cambio en una nueva rama
 
